@@ -1,8 +1,8 @@
 # The Mosquito That Found You at 3 A.M.: One Line
 
 [![make.fun bounty](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46.svg)](https://make.fun/c/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46?utm_source=github&utm_medium=readme&utm_campaign=mosquito2-kiko-20261222)
-[![rank](https://make.fun/badge/kiko719/mosquito2-kiko-20261222/rank.svg)](https://make.fun/c/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46?utm_source=github&utm_medium=readme&utm_campaign=mosquito2-kiko-20261222)
-[![reward](https://make.fun/badge/kiko719/mosquito2-kiko-20261222/reward.svg)](https://make.fun/c/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46?utm_source=github&utm_medium=readme&utm_campaign=mosquito2-kiko-20261222)
+[![rank](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/kiko719/mosquito2-kiko-20261222/rank.svg)](https://make.fun/c/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46?utm_source=github&utm_medium=readme&utm_campaign=mosquito2-kiko-20261222)
+[![reward](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/kiko719/mosquito2-kiko-20261222/reward.svg)](https://make.fun/c/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46?utm_source=github&utm_medium=readme&utm_campaign=mosquito2-kiko-20261222)
 
 Entry for the make.fun bounty [The Mosquito That Found You at 3 A.M.: One Line](https://make.fun/c/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46?utm_source=github&utm_medium=readme&utm_campaign=mosquito2-kiko-20261222): a single funny line (at most 100 characters) spoken by the mosquito, naming the time, a place in the room, and where on the body it bit.
 
